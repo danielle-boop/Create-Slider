@@ -11,35 +11,27 @@
 <body>
 <div class="container">
     <h2>Carousel</h2>
-    <div id="myCarousel" class="carousel slide" data-ride="carousel">
-      <!--Indicators-->
-      <ol class="carousel-indicators">
-        <li data-target="#myCarousel" data-slide-to="0" class="active">Los Angeles</li>
-        <li data-target="#myCarousel" data-slide-to="1">Chicago</li>
-        <li data-target="#myCarousel" data-slide-to="2">Moscow</li>
-      </ol>
-      <!--Wrapper for slides-->
-      <div class="carousel-inner">
-        <div class="item active">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxjnlOZ2tFvISiJcl7L4--u2vuNaO24V0TLA&s" alt="Los Angeles" style="width:100%;">
-        </div>
-        <div class="item">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWA_6oSh5RPC39Ys0kVd-98oA-aw9W5Y65NA&s" alt="Chicago" style="width:100%;">
-        </div>
-        <div class="item">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUmeX16ATXSb1mDGi3pT_aITQccb3RHA2KkQ&s" alt="Moscow" style="width:100%;">
-        </div>
-
-        </div>
-        </div>
-      </div>
-
-      <!--Left and rigt controls-->
-      <a class="left carousel-control" href="#myCarouse" data-slide="prev">
-        <span class="glyphicon glyphicon-chevron-right"></span>
-        <span class="sr-only">Next</span>
-      </a>
+    <div id="carouselExample" class="carousel slide">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+       <img class="d-block w-100" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxjnlOZ2tFvISiJcl7L4--u2vuNaO24V0TLA&s" alt="Los Angeles">
     </div>
+    <div class="carousel-item">
+      <img class="d-block w-100" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWA_6oSh5RPC39Ys0kVd-98oA-aw9W5Y65NA&s" alt="Chicago">
+    </div>
+    <div class="carousel-item">
+      <img class="d-block w-100" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUmeX16ATXSb1mDGi3pT_aITQccb3RHA2KkQ&s" alt="Moscow" >
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
 </div>
 </body>
 </html>

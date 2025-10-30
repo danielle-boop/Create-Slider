@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title> Bootstarp</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body>
+<div class="container">
+    <h2>Carousel</h2>
+    <div id="myCarousel" class="carousel slide" data-ride="carousel">
+      <!--Indicators-->
+      <ol class="carousel-indicators">
+        <li data-target="#myCarousel" data-slide-to="0" class="active">Los Angeles</li>
+        <li data-target="#myCarousel" data-slide-to="1">Chicago</li>
+        <li data-target="#myCarousel" data-slide-to="2">Moscow</li>
+      </ol>
+      <!--Wrapper for slides-->
+      <div class="carousel-inner">
+        <div class="item active">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxjnlOZ2tFvISiJcl7L4--u2vuNaO24V0TLA&s" alt="Los Angeles" style="width:100%;">
+        </div>
+        <div class="item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWA_6oSh5RPC39Ys0kVd-98oA-aw9W5Y65NA&s" alt="Chicago" style="width:100%;">
+        </div>
+        <div class="item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUmeX16ATXSb1mDGi3pT_aITQccb3RHA2KkQ&s" alt="Moscow" style="width:100%;">
+        </div>
+
+        </div>
+        </div>
+      </div>
+
+      <!--Left and rigt controls-->
+      <a class="left carousel-control" href="#myCarouse" data-slide="prev">
+        <span class="glyphicon glyphicon-chevron-right"></span>
+        <span class="sr-only">Next</span>
+      </a>
+    </div>
+</div>
+</body>
+</html>
